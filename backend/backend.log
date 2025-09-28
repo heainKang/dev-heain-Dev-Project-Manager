@@ -1,0 +1,7 @@
+
+> dev-project-manager-backend@1.0.0 start
+> node server.js
+
+🚀 Backend server running on http://localhost:3001
+📁 Database: /home/heain/dev-project-manager/backend/database.sqlite
+Terminated
